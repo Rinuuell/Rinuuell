@@ -5,10 +5,10 @@
     </td>
     <td valign="top">
 <pre>
-Rinnuuell@github
+Rinuuell@github
 ---------------
 OS: Internet (x86_64)
-Host: Rinnuuell's GitHub 
+Host: Rinuuell's GitHub 
 Kernel: Git
 Uptime: 999H
 Language: python, C#, go, js
