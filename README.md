@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td>
-      <img src="./843935.jpg" alt="Profile art" width="210" />
+      <img src="./843935.jpg" alt="Profile art.png" width="210" />
     </td>
     <td valign="top">
 <pre>
